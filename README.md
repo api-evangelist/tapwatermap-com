@@ -1,4 +1,4 @@
-# tapwatermap-com
+# TapWaterMap
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,95 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-tapwatermap-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://tapwatermap.com/
+TapWaterMap provides plain‑English translations of EPA drinking‑water data for cities across the United States. The site lets users search by city or state to view water quality information, methodology, and source references, aiming to make public water data accessible without technical jargon or sales pitches. It aggregates EPA SDWIS records for all 50 states, presenting them in a clear, searchable interface.
+
+**Areas:** Water · Data · EPA · PublicHealth · API
+
+## TapWaterMap on APIs.io
+
+Everything profiled for TapWaterMap is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tapwatermap-com/](https://apis.io/providers/tapwatermap-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [TapWaterMap MCP](https://apis.io/apis/tapwatermap-com/tapwatermap-mcp/) — TapWaterMap runs a free, public Model Context Protocol (MCP) server allowing AI assistants to query US tap‑water quality data without signup or API key.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [TapWaterMap Domain Security](https://apis.io/security/tapwatermap-com/tapwatermap-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tapwatermap.com/)
+- [Documentation](https://tapwatermap.com/developers/)
+- [API reference](https://tapwatermap.com/developers/)
+- [Support](https://tapwatermap.com/about/)
+- [Blog](https://tapwatermap.com/)
+- [Terms of service](https://tapwatermap.com/terms/)
+- [Privacy policy](https://tapwatermap.com/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 13.5** — emerging · rubric 0.29.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 23.8 |
+| Access clarity | 17.0 |
+
+**Agent readiness 3.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tapwatermap-com/](https://apis.io/providers/tapwatermap-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TapWaterMap: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tapwatermap-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
